@@ -1,0 +1,5 @@
+The MultiPaper servers replace your Spigot or Paper server. They are a fork of Paper, with optimsations from both Airplane and Pufferfish, giving you the best possible performance, while still being compatible with the Bukkit plugin ecosystem.
+
+The Master database is great for storing data, but not so good when trying to sync data between the servers in real time. This is where peer-to-peer communications come in. Each MultiPaper server connects to one another to allow data to be updated in real time between them. If a player on server A attacks another player on server B, server A will send that data straight to server B for server B to damage the player and apply any knockback.
+
+The MultiPaper servers also tick the blocks and entities in each loaded chunk. However, time would speed up if multiple servers ticked the same chunk at the same time. Thus, the servers coordinate with the Master server to ensure that each chunk is only ticked by a single server.
