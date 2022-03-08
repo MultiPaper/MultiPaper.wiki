@@ -1,0 +1,1 @@
+The Master database is what allows the servers to store data in a central location that can be accessed by all servers. Servers store chunks, maps, level.dat, player data, banned players, and more in this database. This database also keeps track of which chunk is belongs to which server, and coordinates communications between servers.
