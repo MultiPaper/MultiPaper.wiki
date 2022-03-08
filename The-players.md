@@ -1,0 +1,1 @@
+And finally, you need players. Using MultiPaper is pointless if there aren't even enough players to fill a regular Minecraft server.
