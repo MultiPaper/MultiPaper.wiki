@@ -1,6 +1,6 @@
 # Welcome to the MultiPaper wiki!
 
-Here is the list of plugins that have been tested or modified by the community.
+Here is the list of plugins that have been tested by the community. WARNING: If some plugin isn't there, don't mean it doesn't work. Feel free to test it and send the feedback on [Discord](https://discord.gg/FvyCKbsbMf) on "compatible-plugins" channel.
 
 ### Plugins designed specifically for MultiPaper
 
