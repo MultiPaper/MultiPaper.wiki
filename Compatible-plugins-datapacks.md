@@ -1,10 +1,14 @@
 # Welcome to the MultiPaper wiki!
 
-Here is the list of plugins that have been tested by the community.
+Here is the list of plugins that have been tested or modified by the community.
 
 ### Plugins designed specifically for MultiPaper
 
 - [InvSee](https://github.com/MultiPaper/invsee/releases)
+
+### Plugins modified to work with MultiPaper
+- [NametagEdit](https://github.com/Paul19988/NametagEdit/releases) (Warning: use MySQL rather than yml)
+- [GriefPrevention](https://github.com/Paul19988/GriefPrevention)    / Notes: Enable MySQL settings in config.
 
 ### Compatible
 
@@ -12,10 +16,8 @@ Here is the list of plugins that have been tested by the community.
 - [Chunky](https://www.spigotmc.org/resources/chunky.81534/)
 - [Plasmo Voice](https://www.spigotmc.org/resources/plasmo-voice-server.91064/)    / Notes:  Just put it in every shard (and give every server in the Plasmo Voice config a unique port) 
 - [Themis Anticheat](https://spigotmc.org/resources/themis-anti-cheat-1-17-1-18-bedrock-support-paper-compatibility-free-optimized.90766/)   / Notes: Maybe player Language detection don't work.
-- [NametagEdit](https://github.com/Paul19988/NametagEdit/releases) (Warning: use MySQL rather than yml)
 - [WorldGuard](https://dev.bukkit.org/projects/worldguard)   / Warning: You need to install the syncer plugin [HERE](https://github.com/MultiPaper/worldguard-syncer) alongside WorldGuard
 - [XConomy](https://www.spigotmc.org/resources/xconomy.75669/)     / Notes: You need an external MySQL server to have economy synced
-- [GriefPrevention](https://github.com/Paul19988/GriefPrevention)    / Notes: Enable MySQL settings in config.
 - [SafariNet](https://www.spigotmc.org/resources/%E2%9C%85-safarinet-premium-mob-catcher-plugin.9732/)
 - [Dynmap](https://www.spigotmc.org/resources/dynmap%C2%AE.274/)      / Notes: Install the Dynmap plugin on all servers. Add plugins/dynmap to filesToSyncInRealTime in multipaper.yml to sync the plugin data between servers.   / Warning:  Rendering and live updates of blocks on the map works. Other features untested 
 - [GemsEconomy Remake](https://www.spigotmc.org/resources/gemseconomy-remake-unofficial-fork-1-18-ready.95658/)     / Notes: Enable MySQL on config.
