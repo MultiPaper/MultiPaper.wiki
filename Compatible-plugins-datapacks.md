@@ -34,7 +34,7 @@ Here is the list of plugins that have been tested, made or modified by the commu
 
 
 ### DATAPACKS:
-
+Most datapacks should work with Multipaper by default, you will however have to place them in every shard, and sync the configurations -- if the datapack has one.
 
 ### DataPack designed specifically for MultiPaper
 
