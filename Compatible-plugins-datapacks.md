@@ -4,15 +4,17 @@ Here is the list of plugins that have been tested, made or modified by the commu
 
 **WARNING: If some plugins are not listed, it doesn't mean they aren't compatible, they just have yet to be tested. Feel free to test them and send the feedback on [Discord](https://discord.gg/FvyCKbsbMf) in the "compatible-plugins" channel.**
 
-### Plugins designed specifically for MultiPaper
+### Plugins:
+
+## Plugins designed specifically for MultiPaper
 
 - [InvSee](https://github.com/MultiPaper/invsee/releases)
 
-### Plugins modified to work with MultiPaper
+## Plugins modified to work with MultiPaper
 - [GriefPrevention](https://github.com/Paul19988/GriefPrevention)    / Notes: Enable MySQL settings in config.
 - [NametagEdit](https://github.com/Paul19988/NametagEdit/releases) (Warning: use MySQL rather than yml)
 
-### Compatible
+## Compatible
 
 
 - [Chunky](https://www.spigotmc.org/resources/chunky.81534/)
@@ -27,22 +29,22 @@ Here is the list of plugins that have been tested, made or modified by the commu
 - [WorldEdit](https://dev.bukkit.org/projects/worldedit)
 - [WorldGuard](https://dev.bukkit.org/projects/worldguard)   / Warning: You need to install the syncer plugin [HERE](https://github.com/MultiPaper/worldguard-syncer) alongside WorldGuard
 - [XConomy](https://www.spigotmc.org/resources/xconomy.75669/)     / Notes: You need an external MySQL server to have economy synced
-### Plugins that are not compatible
+## Plugins that are not compatible
 
 - Essentials commands:
     - /tpa
 
 
-### DATAPACKS:
+### Datapacks:
 Most datapacks should work with Multipaper by default, you will however have to place them in every shard, and sync the configurations -- if the datapack has one.
 
-### DataPack designed specifically for MultiPaper
+## DataPack designed specifically for MultiPaper
 
  - N/A
-### Compatible
+## Compatible
 - [VanillaTweaks Armour Statues datapack](https://vanillatweaks.net/picker/datapacks/)   / Note: Just put it in every shard
 
 
-### Datapack that are not compatible
+## Datapack that are not compatible
 
 - N/A
