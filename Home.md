@@ -1,4 +1,5 @@
 # Welcome to the MultiPaper wiki!
+This wiki details the in's and out's of Multipaper and is the go-to resource for support with Multipaper.
 
 ## What is Multipaper?
 Multipaper is a Minecraft server software coded in Java with the objective of being able to host thousands of players in one world. It does this by using sharding, in which multiple servers sync their worlds and send packets to each other to imitate players.
