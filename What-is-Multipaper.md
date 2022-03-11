@@ -6,3 +6,5 @@ Multipaper Master is a proxy & database which communicates between the slave ser
 
 ### How they work together
 The MultiPaper servers also tick the blocks and entities in each loaded chunk. However, time would speed up if multiple servers ticked the same chunk at the same time. Thus, the servers coordinate with the Master server to ensure that each chunk is only ticked by a single server at once, it also accommodates the switching of chunk ownership.
+
+![~~Pyramid Scheme~~ How Multipaper Works](https://github.com/PureGero/MultiPaper/blob/main/assets/multipaper-diagram.jpg)
