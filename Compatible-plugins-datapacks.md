@@ -13,6 +13,7 @@ Here is the list of plugins that have been tested, made or modified by the commu
 ### Plugins modified to work with MultiPaper
 - [GriefPrevention](https://github.com/Paul19988/GriefPrevention)    / Notes: Enable MySQL settings in config.
 - [NametagEdit](https://github.com/Paul19988/NametagEdit/releases) (Warning: use MySQL rather than yml)
+- [EssentialsX](https://github.com/CritterzNFT/Essentials) / Notes: Ensure you sync plugins/Essentials/userdata in real time as it may make some extra commands work, but it may also break some features of EssentialsMysqlStorage
 
 ### Compatible
 
@@ -29,10 +30,18 @@ Here is the list of plugins that have been tested, made or modified by the commu
 - [WorldEdit](https://dev.bukkit.org/projects/worldedit)
 - [WorldGuard](https://dev.bukkit.org/projects/worldguard)   / Warning: You need to install the syncer plugin [HERE](https://github.com/MultiPaper/worldguard-syncer) alongside WorldGuard
 - [XConomy](https://www.spigotmc.org/resources/xconomy.75669/)     / Notes: You need an external MySQL server to have economy synced
+- [LuckPerms](https://luckperms.net/)
+- [BetterRTP](https://www.spigotmc.org/resources/betterrtp-random-wild-teleport.36081/)
+- [ServerListPlus](https://www.spigotmc.org/resources/serverlistplus.241/) / Notes: Must be installed on a proxy; you need `protocolize-bungeecord.jar`.
+- [TabList](https://github.com/xymb-endcrystalme/TabList/releases)
+- [CoreProtect](https://www.spigotmc.org/resources/coreprotect.8631/) / Notes: Add `database-lock: false` to the config.yml and enable MySQL.
+- [AntiRedstoneClock](https://www.spigotmc.org/resources/antiredstoneclock-worldguard-plotsquard-support-1-8-1-17.18557/)
+- [MultiPaperPlaceholders](https://api.extendedclip.com/expansions/multipaperplaceholders/)
+- [AsyncRTP](https://github.com/zekepari/AsyncRTP/releases)
+
 ### Plugins that are not compatible
 
-- Essentials commands:
-    - /tpa
+
 
 
 ## Datapacks:
