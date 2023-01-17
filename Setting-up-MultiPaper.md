@@ -1,7 +1,7 @@
 Download MultiPaper and MultiPaper-Master from [multipaper.io](https://multipaper.io)
 Place your worlds inside the directory being used for MultiPaper-Master
 Start the MultiPaper-Master by either:
-   - Standalone: java `-jar multipaper-master.jar <port> [optionalProxyPort]`
+   - Standalone: `java -jar multipaper-master.jar <port> [optionalProxyPort]`
    - BungeeCord plugin: Set the port in `plugins/MultiPaperProxy/config.yml`
 In each MultiPaper server:
    - Run the server once the generate the config file `multipaper.yml`
